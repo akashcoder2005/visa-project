@@ -128,8 +128,8 @@ export default function ChatBot() {
               <Sparkles className="w-8 h-8 text-accent" />
             </div>
             <div>
-              <h2 className="font-bold text-lg text-white">Hello! I'm VisaBot</h2>
-              <p className="text-blue-200/60 text-sm mt-1 max-w-sm">
+              <h2 className="font-bold text-lg text-black">Hello! I'm VisaBot</h2>
+              <p className="text-black-200/60 text-sm mt-1 max-w-sm">
                 I'm your AI visa assistant. Ask me anything about visa applications, requirements, renewals, or the processing system.
               </p>
             </div>
@@ -155,7 +155,7 @@ export default function ChatBot() {
               </div>
               <div className="max-w-[75%]">
                 <div className="rounded-2xl px-4 py-2.5 text-sm leading-relaxed bg-card border border-card-border rounded-tl-sm">
-                  Hello! I'm VisaBot, your AI visa assistant powered by Claude. I can help you with visa requirements, application status, renewal guidance, and more. How can I assist you today?
+                  Hello! I'm VisaBot, your AI visa assistant powered by Gemini. I can help you with visa requirements, application status, renewal guidance, and more. How can I assist you today?
                 </div>
               </div>
             </div>
@@ -198,7 +198,7 @@ export default function ChatBot() {
       <div className="p-4 bg-white" style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}>
         <div className="flex gap-2 items-end max-w-4xl mx-auto">
           <Textarea
-            placeholder="Ask VisaBot anything about visa applications..."
+            placeholder="Ask  anything about visa applications..."
             className="min-h-[44px] max-h-[120px] resize-none"
             value={input}
             onChange={e => setInput(e.target.value)}
